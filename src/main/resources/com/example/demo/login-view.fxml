@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="20.0" xmlns:fx="http://javafx.com/fxml/1"
+      xmlns="http://javafx.com/javafx/25" fx:controller="com.example.demo.LoginController"
+      style="-fx-background-color: linear-gradient(to bottom, #667eea 0%, #764ba2 100%);">
+    <padding>
+        <Insets bottom="40.0" left="40.0" right="40.0" top="40.0" />
+    </padding>
+
+    <!-- Contenedor con fondo blanco -->
+    <VBox alignment="CENTER" spacing="15" style="-fx-background-color: white; -fx-background-radius: 10; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0, 0, 5);" maxWidth="350">
+        <padding>
+            <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+        </padding>
+
+        <!-- Título -->
+        <Label text="🏥 SISTEMA HOSPITALARIO" style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #667eea;" />
+        <Label text="Iniciar Sesión" style="-fx-font-size: 16px; -fx-text-fill: #666;" />
+
+        <Separator prefWidth="280" />
+
+        <!-- Usuario -->
+        <VBox spacing="5">
+            <Label text="Usuario:" style="-fx-font-weight: bold;" />
+            <TextField fx:id="usuarioField" promptText="Ingrese su usuario"
+                       style="-fx-pref-width: 280; -fx-pref-height: 35;" />
+        </VBox>
+
+        <!-- Contraseña -->
+        <VBox spacing="5">
+            <Label text="Contraseña:" style="-fx-font-weight: bold;" />
+            <PasswordField fx:id="passwordField" promptText="Ingrese su contraseña"
+                           style="-fx-pref-width: 280; -fx-pref-height: 35;" />
+        </VBox>
+
+        <!-- Mensaje de error -->
+        <Label fx:id="mensajeLabel" style="-fx-text-fill: red; -fx-font-size: 12px;" wrapText="true" />
+
+        <!-- Botón -->
+        <Button text="INGRESAR" onAction="#onLoginClick"
+                style="-fx-background-color: #667eea; -fx-text-fill: white; -fx-font-weight: bold; -fx-pref-width: 280; -fx-pref-height: 40; -fx-cursor: hand;" />
+
+        <!-- Info de prueba -->
+        <VBox spacing="3" style="-fx-background-color: #f0f0f0; -fx-padding: 10; -fx-background-radius: 5;">
+            <Label text="👤 Usuario de prueba:" style="-fx-font-size: 11px; -fx-font-weight: bold;" />
+            <Label text="Usuario: admin" style="-fx-font-size: 11px;" />
+            <Label text="Contraseña: admin123" style="-fx-font-size: 11px;" />
+        </VBox>
+    </VBox>
+</VBox>
